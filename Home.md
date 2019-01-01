@@ -1,0 +1,3 @@
+The work implemented in this repository is an assessment for a job interview
+- https://www.equalexperts.com/
+
